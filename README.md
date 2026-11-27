@@ -1,6 +1,8 @@
 # MERIDIAN SKIES
 
 [![best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Elluddd/flight-game-20261127/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Elluddd/flight-game-20261127/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
 
 A golden-hour bush flight over the Meridian Archipelago — a complete, original
 flight game that plays offline in a desktop browser from its own files.
